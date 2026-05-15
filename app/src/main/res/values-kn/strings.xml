@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ</string>
+    <string name="search_hint">ತುರ್ತುಸ್ಥಿತಿ ಹುಡುಕಿ...</string>
+    <string name="language_toggle">English</string>
+    <string name="emergency_tips">ಸಲಹೆಗಳು</string>
+    <string name="audio_mode">ಆಡಿಯೋ</string>
+    
+    <!-- Emergency Titles -->
+    <string name="snake_bite">ಹಾವು ಕಡಿತ</string>
+    <string name="heart_attack">ಹೃದಯಾಘಾತ</string>
+    <string name="burns">ಸುಟ್ಟ ಗಾಯಗಳು</string>
+    <string name="fracture">ಮೂಳೆ ಮುರಿತ</string>
+    <string name="choking">ಉಸಿರುಗಟ್ಟುವಿಕೆ</string>
+    <string name="poisoning">ವಿಷ ಸೇವನೆ</string>
+    <string name="bleeding">ರಕ್ತಸ್ರಾವ</string>
+    <string name="electric_shock">ವಿದ್ಯುತ್ ಆಘಾತ</string>
+    <string name="dog_bite">ನಾಯಿ ಕಡಿತ</string>
+    <string name="fainting">ಪ್ರಜ್ಞೆ ತಪ್ಪುವುದು</string>
+    
+    <string name="emergency_instruction">ಈ ಕೂಡಲೇ ಈ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಿ...</string>
+</resources>

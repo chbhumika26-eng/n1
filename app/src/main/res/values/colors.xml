@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#D32F2F</color>
+    <color name="primary_dark">#9A0007</color>
+    <color name="primary_light">#FF6659</color>
+    <color name="accent">#1976D2</color>
+    
+    <color name="emergency_red">#FF1744</color>
+    <color name="emergency_orange">#FF9100</color>
+    <color name="emergency_yellow">#FFEA00</color>
+    <color name="emergency_blue">#2979FF</color>
+    
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#212121</color>
+    
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

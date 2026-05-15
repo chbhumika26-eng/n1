@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Pratham-Chikitse</string>
+    <string name="search_hint">Search Emergency...</string>
+    <string name="language_toggle">ಕನ್ನಡ</string>
+    <string name="emergency_tips">Tips</string>
+    <string name="audio_mode">Audio</string>
+    
+    <!-- Emergency Titles -->
+    <string name="snake_bite">Snake Bite</string>
+    <string name="heart_attack">Heart Attack</string>
+    <string name="burns">Burns</string>
+    <string name="fracture">Fracture</string>
+    <string name="choking">Choking</string>
+    <string name="poisoning">Poisoning</string>
+    <string name="bleeding">Bleeding</string>
+    <string name="electric_shock">Electric Shock</string>
+    <string name="dog_bite">Dog Bite</string>
+    <string name="fainting">Fainting</string>
+    
+    <string name="emergency_instruction">Follow these steps immediately...</string>
+</resources>
